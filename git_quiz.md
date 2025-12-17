@@ -12,4 +12,6 @@
    - 답 : o
    - 이유 : commited 된 이전 버전들을 확인 가능하다
 5. 버전을 기록하는 프로세스는 git add -> git commit 이다.
+   - 답 : o
+   - 이유 : add로 staging area에 올리고 commit으로 repository에 기록한다.
 6. 변경사항은 6하원칙에 따라 직접 남겨야 한다.
